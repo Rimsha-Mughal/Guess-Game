@@ -1,0 +1,146 @@
+ *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(55deg, #ca2c6b ,#37da93 , #286eab);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height:100vh;
+    padding: 10px; 
+    overflow-x: hidden;
+  }
+
+  .container {
+    background:linear-gradient(45deg , #890c3e ,#17a266 , #0e4472);
+    border-radius: 35px;
+    box-shadow: 0 40px 40px rgba(0, 0, 0, 0.6);
+    padding:3vw;
+    max-width:600px;
+    max-height:650px;
+    width:100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  h1 {
+    font-size:28px;
+    margin-bottom: 0%;
+    margin-top: 0%;
+    text-align: center;
+  }
+
+  .instructions {
+    font-size:medium;
+    font-weight:500;
+    margin-bottom: 1.5em;
+    text-align: center;
+  }
+
+  .difficulty {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 2rem;
+    width: 100%;
+  }
+
+  button {
+    flex: 1 1 100px;
+    padding: 0.75rem 1.2rem;
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+    border: none;
+    border-radius: 8px;
+    background-color: #890c3e;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    min-width: 80px;
+  }
+
+  button:hover {
+    background-color: #992855;
+    transform: translateY(-1px);
+  }
+
+  #game-area {
+    display: none;
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #game-area p {
+    font-size:20px;
+    font-weight:500;
+    margin-top:0%;
+    text-align: center;
+  }
+
+  #guess-input {
+    width:60%;
+    max-width:200px;
+    padding: 0.5rem;
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+    border: 2px solid #9e185f;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  #submit-btn {
+    padding: 0.5rem;
+    margin-bottom:5px;
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+    border: none;
+    border-radius: 8px;
+    background-color: #890c3e;
+    color: #fff;
+    cursor: pointer;
+    /* margin-bottom: 1.5rem; */
+  }
+
+  #submit-btn:hover {
+    background-color:#992855 ;
+    transform: translateY(-1px);
+  }
+
+  #message {
+    font-size:25px;
+    font-weight:400;
+    min-height:1px;
+    margin-bottom:1px;
+    text-align: center;
+  }
+
+  #restart-btn {
+    /* padding: 0.75rem 1.2rem; */
+    font-size:20px;
+    border: none;
+    border-radius:10px;
+    background-color: #890c3e;
+    color: #fff;
+    cursor: pointer;
+    display: none;
+  }
+
+  #restart-btn:hover {
+    background-color: #992855 ;
+    transform: translateY(-1px);
+  }
+
+  @media(max-width: 400px){
+    body { padding: 5px; }
+    h1 { font-size: 6vw; }
+    .instructions { font-size: 4vw; }
+    #guess-input { width: 70%; font-size: 4vw; }
+    #submit-btn, #restart-btn { font-size: 4vw; padding: 1rem; }
+    #message { font-size: 4vw; }
+  }
